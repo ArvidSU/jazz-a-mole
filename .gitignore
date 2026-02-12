@@ -1,0 +1,29 @@
+node_modules/
+
+# Build and framework outputs
+.svelte-kit/
+build/
+dist/
+.vite/
+
+# Test artifacts
+playwright-report/
+test-results/
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment and local overrides
+.env
+.env.*
+!.env.example
+*.local
+
+# OS/editor files
+.DS_Store
+.idea/
+.vscode/
